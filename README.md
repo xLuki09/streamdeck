@@ -72,6 +72,4 @@ I learned the first basics of PCB manufacturing in KiCad, how to use Footprints,
 
 - [`BOM.csv`](BOM.csv) - spreadsheet-friendly parts list
 
-- [`BOM.md`](BOM.md) - formatted parts list
-
 - [`JOURNAL.md`](JOURNAL.md) - project development journal
