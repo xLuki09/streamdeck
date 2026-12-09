@@ -31,7 +31,7 @@ I designed everything in KiCad and did all the researching and wiring myself.
 
 ### PCB layout
 
-![KiCad PCB layout showing the nine switches, controller, and rotary encoder](IMAGE/board-layout.png)
+![KiCad PCB layout showing the nine switches, controller, and rotary encoder](IMAGE/board-layout2.png)
 
 ## Bill of Materials (BOM)
 
