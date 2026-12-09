@@ -35,21 +35,20 @@ I designed everything in KiCad and did all the researching and wiring myself.
 
 ## Bill of Materials (BOM)
 
-| Part | Quantity | Unit price (EUR) | Line total (EUR) | Supplier / link |
-
+| Part | Qty. | Unit Price | Total Price | Supplier |
+|:---|:---:|---:|---:|:---:|
 | Seeed Studio XIAO ESP32-C3 | 1 | €6.53 | €6.53 | [TME](https://www.tme.eu/de/details/seeed-113991054/sets-zur-datenuebertragung/seeed-studio/xiao-esp32c3/) |
+| 1N4148 DO-35 Diode | 9 | €0.09 | €0.81 | [Farnell](https://de.farnell.com/multicomp-pro/1n4148-do-35/kleinsignal-schaltdiode-100v-do/dp/2675146) |
+| CHERRY MX Red Switch | 9 | €0.45 | €4.05 | [Reichelt](https://www.reichelt.com/de/de/shop/produkt/cherry_mx_red_-_tastenmodul_-_schnappbefestigung-401643) |
+| Same Sky RIC11-31S20D5S-TH Rotary Encoder | 1 | €2.46 | €2.46 | [Mouser](https://www.mouser.at/de/ProductDetail/Same-Sky/RIC11-31S20D5S-TH?qs=HoCaDK9Nz5eSYaSXLeou6g%3D%3D) |
+| Custom PCB Prototype | 1 | €5.00 | €5.00 | [PCBWay](https://www.pcbway.com/orderonline.aspx) |
+| **Total** | | | **€18.85** | |
 
-| 1N4148 DO-35 diode | 9 | €0.09 | €0.81 | [Farnell](https://de.farnell.com/multicomp-pro/1n4148-do-35/kleinsignal-schaltdiode-100v-do/dp/2675146) |
+*Prices exclude shipping costs.*
 
-| CHERRY MX Red key switch | 9 | €0.45 | €4.05 | [Reichelt](https://www.reichelt.com/de/de/shop/produkt/cherry_mx_red_-_tastenmodul_-_schnappbefestigung-401643) |
-
-| Same Sky RIC11-31S20D5S-TH rotary encoder with push switch | 1 | €2.46 | €2.46 | [Mouser](https://www.mouser.at/de/ProductDetail/Same-Sky/RIC11-31S20D5S-TH?qs=HoCaDK9Nz5eSYaSXLeou6g%3D%3D)] |
-
-| Custom PCB prototype | 1 | €5.00 | €5.00 | [PCBWay](https://www.pcbway.com/orderonline.aspx) |
-
-| **total** | | | **€18.85** | Excludes shipping |
-
-The full parts list is available as [BOM.md](BOM.md), amd also as a .csv in [BOM.csv](BOM.csv).
+The complete parts list is also available as:
+- [BOM.md](https://github.com/xLuki09/streamdeck/blob/main/BOM.md)
+- [BOM.csv](https://github.com/xLuki09/streamdeck/blob/main/BOM.csv)
 
 ## Building the PCB
 
