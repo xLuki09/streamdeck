@@ -35,7 +35,7 @@ I designed everything in KiCad and did all the researching and wiring myself.
 
 ## Bill of Materials (BOM)
 
-| Part | Qty. | Unit Price | Total Price | Supplier |
+| Part | Qty. | Unit Price | Total Price | Website |
 |:---|:---:|---:|---:|:---:|
 | Seeed Studio XIAO ESP32-C3 | 1 | €6.53 | €6.53 | [TME](https://www.tme.eu/de/details/seeed-113991054/sets-zur-datenuebertragung/seeed-studio/xiao-esp32c3/) |
 | 1N4148 DO-35 Diode | 9 | €0.09 | €0.81 | [Farnell](https://de.farnell.com/multicomp-pro/1n4148-do-35/kleinsignal-schaltdiode-100v-do/dp/2675146) |
