@@ -16,7 +16,7 @@ I designed everything in KiCad and did all the researching and wiring myself.
 
 - **Manufacturing:** not ordered yet.
 
-- **Gerbers:** included in [`PCB/MacroBoardv3gerber.zip`](PCB/MacroBoardv3gerber.zip) for anyone who wants to built it themselves.
+- **Gerbers:** included in [`PCB/MacroBoardv4gerber.zip`](PCB/MacroBoardv4gerber.zip) for anyone who wants to built it themselves.
 
 - **Enclosure:** close to being finished, still has to be tested with the original board (3D print a prototype)
 
@@ -54,7 +54,7 @@ The complete parts list is also available as:
 
 1. Open [`PCB/MacroBoard.kicad_sch`](PCB/MacroBoard.kicad_sch) or [`PCB/MacroBoard.kicad_pcb`](PCB/MacroBoard.kicad_pcb) in KiCad.
 
-2. Use the Gerber and drill files in [`PCB/MacroBoardv3gerber.zip`](PCB/MacroBoardv3gerber.zip) to order the PCB.
+2. Use the Gerber and drill files in [`PCB/MacroBoardv4gerber.zip`](PCB/MacroBoardv4gerber.zip) to order the PCB.
 
 3. Order the components and assemble them.
 
@@ -68,7 +68,7 @@ I learned the first basics of PCB manufacturing in KiCad, how to use Footprints,
 
 - [`PCB/MacroBoard.kicad_pcb`](PCB/MacroBoard.kicad_pcb) - PCB layout
 
-- [`PCB/MacroBoardv3gerber.zip`](PCB/MacroBoardv3gerber.zip) - Gerber and drill files
+- [`PCB/MacroBoardv3gerber.zip`](PCB/MacroBoardv4gerber.zip) - Gerber and drill files
 
 - [`BOM.csv`](BOM.csv) - spreadsheet-friendly parts list
 
