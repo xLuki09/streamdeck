@@ -20,7 +20,7 @@ I designed everything in KiCad and did all the researching and wiring myself.
 
 - **Enclosure:** close to being finished, still has to be tested with the original board (3D print a prototype)
 
-- **Firmware:** not available yet.
+- **Firmware:** the first version v1 is available under [`Firmware/v1`](Firmware/v1) but it only writes in the serial monitor of the Arduino IDE and you need the exact pinout like shown in the KiCad files.
 
 
 ## Board images
