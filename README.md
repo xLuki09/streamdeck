@@ -35,20 +35,18 @@ I designed everything in KiCad and did all the researching and wiring myself.
 
 ## Bill of Materials (BOM)
 
-| Part | Qty. | Unit Price | Total Price | Website |
-|:---|:---:|---:|---:|:---:|
-| Seeed Studio XIAO ESP32-C3 | 1 | €6.53 | €6.53 | [TME](https://www.tme.eu/de/details/seeed-113991054/sets-zur-datenuebertragung/seeed-studio/xiao-esp32c3/) |
-| 1N4148 DO-35 Diode | 9 | €0.09 | €0.81 | [Farnell](https://de.farnell.com/multicomp-pro/1n4148-do-35/kleinsignal-schaltdiode-100v-do/dp/2675146) |
-| CHERRY MX Red Switch | 9 | €0.45 | €4.05 | [Reichelt](https://www.reichelt.com/de/de/shop/produkt/cherry_mx_red_-_tastenmodul_-_schnappbefestigung-401643) |
-| Same Sky RIC11-31S20D5S-TH Rotary Encoder | 1 | €2.46 | €2.46 | [Mouser](https://www.mouser.at/de/ProductDetail/Same-Sky/RIC11-31S20D5S-TH?qs=HoCaDK9Nz5eSYaSXLeou6g%3D%3D) |
-| Custom PCB Prototype | 1 | €5.00 | €5.00 | [PCBWay](https://www.pcbway.com/orderonline.aspx) |
-| **Total** | | | **€18.85** | |
+| Part | Type | Quantity | Unit price (EUR) | Line total (EUR) | Link | Vendor | Funding | Notes |
+|:---|:---:|---:|---:|---:|:---:|:---|:---|:---|
+| XIAO ESP32C3 | Part | 1 | 8.40 | 8.40 | [link](https://www.reichelt.de/de/de/shop/produkt/xiao_esp32s3_dual-core_wifi_bt5_0_ohne_header-358354?search=xiao%2520esp32s3&) | tme.eu | Grant | |
+| 1N4148 (DO-35) | Part | 50 | 0.08 | 2.70 | [link](https://de.farnell.com/multicomp-pro/1n4148-do-35/kleinsignal-schaltdiode-100v-do/dp/2675146?srsltid=AU7gw4UPcVl8WvtlSA1KH94823s6lBjgauUH7XigGZefbHUOd1VGjU0r) | farnell.com | Grant | |
+| PCB | PCB | 1 | 1.00 | 5.00 | [link](https://www.pcbway.com/orderonline.aspx) | PCBway | Grant | |
+| CHERRY MX Red key switch | Part | 9 | 0.49 | 4.41 | [link](https://www.reichelt.com/de/de/shop/produkt/cherry_mx_red_-*tastenmodul*-_schnappbefestigung-401643) | Reichelt | Already own | |
+| Same Sky RIC11-31S20D5S-TH rotary encoder with push switch | Part | 1 | 2.50 | 2.50 | [link](https://www.reichelt.de/de/de/shop/produkt/entwicklerboards_-_kodierter_drehschalter-239260) | reichelt | Grant | |
+| Estimated total shipping | Shipping | 1 | 10.00 | 10.00 |  |  | Grant | |
+| **Total** |  |  |  | **33.01** |  |  |  |  |
+| **Grant total** |  |  |  | **28.60** |  |  |  |  |
 
-*Prices exclude shipping costs.*
-
-The complete parts list is also available as:
-- [BOM.md](https://github.com/xLuki09/streamdeck/blob/main/BOM.md)
-- [BOM.csv](https://github.com/xLuki09/streamdeck/blob/main/BOM.csv)
+Source: [BOM.csv](BOM.csv).
 
 ## Building the PCB
 
